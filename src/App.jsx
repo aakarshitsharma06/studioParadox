@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
 import { Analytics } from '@vercel/analytics/react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import SmoothScroll from './components/SmoothScroll';
 import StartupAnimation from './components/StartupAnimation';
 import ScrollIndicator from './components/ScrollIndicator';
@@ -36,6 +37,7 @@ export default function App() {
       <BrowserRouter>
         <ScrollToTop />
         <Analytics />
+        <SpeedInsights />
 
         {/* Cinematic Startup Intro Animation */}
         {!startupComplete && (
