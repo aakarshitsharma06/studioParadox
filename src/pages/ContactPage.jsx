@@ -94,9 +94,9 @@ export default function ContactPage() {
             <div className="p-8 rounded-2xl bg-white/[0.02] border border-white/10 space-y-8 font-mono text-xs">
               <div className="flex items-center justify-between border-b border-white/10 pb-4">
                 <span className="text-foreground/40 tracking-ultra uppercase text-[10px]">
-                  HEADQUARTERS
+                  HEADQUARTERS · JAMMU
                 </span>
-                <span className="text-accent text-[11px]">31.3°N · 75.6°E</span>
+                <span className="text-accent text-[11px]">32.7°N · 74.8°E</span>
               </div>
 
               <div className="space-y-4">
@@ -140,14 +140,23 @@ export default function ContactPage() {
                 </div>
               </div>
 
-              <div className="pt-2 border-t border-white/10">
+              <div className="pt-2 border-t border-white/10 flex flex-wrap items-center justify-between gap-4">
                 <a
-                  href="https://maps.google.com/?q=Studio+Paradox+Architecture"
+                  href="https://maps.google.com/?q=Jammu,Jammu+and+Kashmir,India"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 text-white hover:text-accent text-[11px] tracking-wider uppercase"
                 >
-                  <span>VIEW ON MAP</span>
+                  <span>VIEW JAMMU STUDIO ON MAP</span>
+                  <ArrowUpRight className="w-3 h-3" />
+                </a>
+                <a
+                  href="https://www.instagram.com/studio.paradoxx/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 text-accent hover:text-white text-[11px] tracking-wider uppercase"
+                >
+                  <span>@STUDIO.PARADOXX</span>
                   <ArrowUpRight className="w-3 h-3" />
                 </a>
               </div>

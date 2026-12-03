@@ -76,20 +76,20 @@ export default function HomePage() {
                 </div>
                 <div>
                   <span className="text-foreground/40 block">STUDIO</span>
-                  <span className="text-white">Paradox HQ</span>
+                  <span className="text-white">Jammu HQ</span>
                 </div>
                 <div>
-                  <span className="text-foreground/40 block">PRACTICE</span>
-                  <span className="text-white">Architecture · Interiors</span>
+                  <span className="text-foreground/40 block">PRINCIPAL</span>
+                  <span className="text-white">Er. Ayush Mahajan</span>
                 </div>
                 <div>
                   <span className="text-foreground/40 block">REACH</span>
-                  <span className="text-white">India & Global</span>
+                  <span className="text-white">J&K · India & Global</span>
                 </div>
               </div>
             </div>
 
-            {/* Founders Photo & 3 Stats Counters */}
+            {/* Studio Showcase & 3 Stats Counters */}
             <div className="md:col-span-7 flex flex-col justify-between space-y-10">
               {/* Studio Image */}
               <div className="relative aspect-[16/9] rounded-2xl overflow-hidden border border-white/10 group">
@@ -100,9 +100,9 @@ export default function HomePage() {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent" />
                 <div className="absolute bottom-4 left-6 right-6 flex items-baseline justify-between font-mono text-xs text-foreground/80">
-                  <span className="text-white font-medium">Studio Paradox Partners</span>
+                  <span className="text-white font-medium">Er. Ayush Mahajan</span>
                   <span className="text-foreground/50 uppercase text-[10px]">
-                    CO-FOUNDERS & PRINCIPAL ARCHITECTS
+                    FOUNDER & PRINCIPAL · JAMMU
                   </span>
                 </div>
               </div>

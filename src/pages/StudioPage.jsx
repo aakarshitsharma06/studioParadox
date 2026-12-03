@@ -32,37 +32,40 @@ export default function StudioPage() {
           </div>
         </div>
 
-        {/* 02: Principal Architects Section */}
+        {/* 02: Leadership & Founder Section */}
         <section className="space-y-12 border-b border-white/10 pb-20">
           <div className="flex items-center justify-between">
             <span className="font-mono text-xs tracking-ultra uppercase text-accent">
-              THE TEAM · PRINCIPAL ARCHITECTS
+              LEADERSHIP · JAMMU HEADQUARTERS
             </span>
             <span className="font-mono text-xs text-foreground/40 uppercase">
-              CO-FOUNDERS
+              FOUNDER & OWNER
             </span>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
+          <div className="grid grid-cols-1 gap-12">
             {studioInfo.founders.map((founder, i) => (
-              <div key={i} className="space-y-6 p-8 rounded-2xl bg-white/[0.02] border border-white/10 group">
-                <div className="relative aspect-[4/3] rounded-xl overflow-hidden border border-white/10">
+              <div key={i} className="grid grid-cols-1 md:grid-cols-12 gap-8 items-center p-8 rounded-2xl bg-white/[0.02] border border-white/10 group">
+                <div className="md:col-span-5 relative aspect-[4/3] rounded-xl overflow-hidden border border-white/10">
                   <img
                     src={founder.image}
                     alt={founder.name}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                   />
                 </div>
-                <div className="space-y-2">
+                <div className="md:col-span-7 space-y-3">
                   <span className="font-mono text-xs text-accent tracking-widest uppercase block">
                     {founder.role}
                   </span>
-                  <h3 className="font-display text-3xl text-white font-light">
+                  <h3 className="font-display text-3xl sm:text-4xl text-white font-light">
                     {founder.name}
                   </h3>
                   <p className="font-mono text-xs md:text-sm text-foreground/70 leading-relaxed pt-2">
                     {founder.bio}
                   </p>
+                  <div className="pt-4 font-mono text-[11px] text-foreground/50 uppercase tracking-widest">
+                    Jammu, Jammu & Kashmir · Studio Paradox
+                  </div>
                 </div>
               </div>
             ))}

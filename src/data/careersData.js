@@ -38,7 +38,7 @@ export const openPositions = [
     department: 'Architecture Studio',
     type: 'Full-time · On-site',
     experience: '5–8 Years',
-    location: 'Jalandhar Studio, Punjab',
+    location: 'Jammu Studio, J&K',
     overview: 'Lead high-profile luxury residential and commercial projects from initial concept through complex structural execution.',
     responsibilities: [
       'Manage multiple project design teams and mentor junior architects',
@@ -59,7 +59,7 @@ export const openPositions = [
     department: 'Computational & Interactive',
     type: 'Full-time · On-site',
     experience: '2–5 Years',
-    location: 'Jalandhar Studio, Punjab',
+    location: 'Jammu Studio, J&K',
     overview: 'Craft next-generation real-time architectural walkthroughs and interactive virtual reality experiences for client reviews.',
     responsibilities: [
       'Translate 3D architectural models into high-fidelity Unreal Engine 5 environments',
@@ -78,7 +78,7 @@ export const openPositions = [
     department: 'Visualisation',
     type: 'Full-time · On-site',
     experience: '3–6 Years',
-    location: 'Jalandhar Studio, Punjab',
+    location: 'Jammu Studio, J&K',
     overview: 'Create photo-realistic architectural renders and mood-driven digital cinematography for international design submissions.',
     responsibilities: [
       'Produce cinematic exterior and interior architectural stills',
@@ -96,7 +96,7 @@ export const openPositions = [
     department: 'Architecture Studio',
     type: 'Full-time · On-site',
     experience: '3–5 Years',
-    location: 'Jalandhar Studio, Punjab',
+    location: 'Jammu Studio, J&K',
     overview: 'Drive architectural detailing, GFC preparation, and on-site contractor coordination for bespoke luxury villas.',
     responsibilities: [
       'Develop construction drawing packages and detail schedules',
@@ -114,7 +114,7 @@ export const openPositions = [
     department: 'Interiors',
     type: 'Full-time · On-site',
     experience: '4–7 Years',
-    location: 'Jalandhar Studio, Punjab',
+    location: 'Jammu Studio, J&K',
     overview: 'Curate luxury interior spaces, bespoke furniture joinery, and tactile material palettes for private residences.',
     responsibilities: [
       'Lead interior spatial layouts, custom furniture drawings, and lighting design',

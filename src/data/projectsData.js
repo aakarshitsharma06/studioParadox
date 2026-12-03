@@ -5,14 +5,14 @@ export const signatureProjects = [
     title: 'ANANDA',
     category: 'Architecture & Interiors',
     typology: 'Luxury Residence',
-    location: 'Amritsar, Punjab, India',
+    location: 'Jammu, J&K, India',
     year: '2024',
     area: '14,500 sq.ft',
     heroImage: '/media/projects/esha-residence.jpg',
     secondaryImage: '/media/projects/parabolic-s4.jpg',
     video: '/media/projects/hero-walkthrough.mp4',
     tagline: 'A sanctuary formed by water, raw stone, and expansive courtyards.',
-    description: 'Ananda is an architectural retreat in Punjab that redefines residential serenity. Built as an inward-facing sanctuary, the home navigates intense regional heat through expansive water courtyards, deep verandas, and porous concrete screens.',
+    description: 'Ananda is an architectural retreat in Jammu that redefines residential serenity. Built as an inward-facing sanctuary, the home navigates regional climate through expansive water courtyards, deep verandas, and porous concrete screens.',
     drawings: [
       '/media/projects/elevation-home.jpg',
       '/media/projects/purkhoo-facade.jpg'
@@ -42,9 +42,9 @@ export const signatureProjects = [
     ],
     specs: {
       client: 'Private Commission',
-      principalArchitects: 'Ar. Shiv Dada, Ar. Mohit Chawla',
+      principalArchitects: 'Er. Ayush Mahajan',
       team: 'Megha Dada, Mahesh V, Desraj',
-      structuralConsultant: '23DC Engineering'
+      structuralConsultant: 'Studio Paradox Engineering'
     }
   },
   {
@@ -53,7 +53,7 @@ export const signatureProjects = [
     title: 'RESIDENCE ONDRA',
     category: 'Architecture',
     typology: 'Private Residence',
-    location: 'Amritsar, Punjab',
+    location: 'Jammu, J&K',
     year: '2023',
     area: '18,200 sq.ft',
     heroImage: '/media/projects/ram-residence.jpg',
@@ -83,7 +83,7 @@ export const signatureProjects = [
     ],
     specs: {
       client: 'Private Family',
-      principalArchitects: 'Ar. Shiv Dada, Ar. Mohit Chawla',
+      principalArchitects: 'Er. Ayush Mahajan',
       team: 'Ayushi Maurya, Mansi Bitoliya',
       structuralConsultant: 'Delcon Consultants'
     }
@@ -123,9 +123,9 @@ export const signatureProjects = [
     ],
     specs: {
       client: 'Undisclosed',
-      principalArchitects: 'Ar. Shiv Dada, Ar. Mohit Chawla',
+      principalArchitects: 'Er. Ayush Mahajan',
       team: 'Goutham Raj V, Roopa C H',
-      structuralConsultant: '23DC Studio'
+      structuralConsultant: 'Studio Paradox'
     }
   },
   {
@@ -158,9 +158,9 @@ export const signatureProjects = [
     ],
     specs: {
       client: 'Private Residence',
-      principalArchitects: 'Ar. Shiv Dada, Ar. Mohit Chawla',
+      principalArchitects: 'Er. Ayush Mahajan',
       team: 'Nidhi Hiranwar, Vishwajith V K',
-      structuralConsultant: '23DC Interiors'
+      structuralConsultant: 'Studio Paradox Interiors'
     }
   },
   {
@@ -193,9 +193,9 @@ export const signatureProjects = [
     ],
     specs: {
       client: 'Royal Hospitality Group',
-      principalArchitects: 'Ar. Shiv Dada, Ar. Mohit Chawla',
+      principalArchitects: 'Er. Ayush Mahajan',
       team: 'Aparna Bhattathiri, Gautam Chaudhary',
-      structuralConsultant: '23DC Studio'
+      structuralConsultant: 'Studio Paradox'
     }
   }
 ];

@@ -38,7 +38,7 @@ export default function ApplicationModal({ position, isOpen, onClose }) {
             <CheckCircle className="w-12 h-12 text-accent mx-auto" />
             <h3 className="font-display text-3xl text-white">Application Received</h3>
             <p className="font-mono text-xs text-foreground/70 max-w-md mx-auto leading-relaxed">
-              Thank you for applying to the <span className="text-white">{position?.title}</span> position at 23DC Architects. Our hiring team will review your portfolio and reach out within 5 working days.
+              Thank you for applying to the <span className="text-white">{position?.title}</span> position at Studio Paradox. Our hiring team will review your portfolio and reach out within 5 working days.
             </p>
             <button
               onClick={resetAndClose}
@@ -51,7 +51,7 @@ export default function ApplicationModal({ position, isOpen, onClose }) {
           <div className="space-y-6">
             <div>
               <span className="font-mono text-[10px] text-accent tracking-ultra uppercase block mb-1">
-                CAREERS APPLICATION · 23DC
+                CAREERS APPLICATION · STUDIO PARADOX
               </span>
               <h3 className="font-display text-2xl sm:text-3xl text-white font-light">
                 Apply for {position?.title}

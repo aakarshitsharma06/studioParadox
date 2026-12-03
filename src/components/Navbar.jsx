@@ -52,7 +52,7 @@ export default function Navbar() {
   ];
 
   const socialLinks = [
-    { name: 'Instagram', url: 'https://www.instagram.com/' },
+    { name: 'Instagram', url: 'https://www.instagram.com/studio.paradoxx/' },
     { name: 'LinkedIn', url: 'https://www.linkedin.com/' },
     { name: 'YouTube', url: 'https://www.youtube.com/' },
     { name: 'Pinterest', url: 'https://pinterest.com/' },
@@ -199,7 +199,7 @@ export default function Navbar() {
                     HQ
                   </span>
                   <p className="text-foreground/90">Studio Paradox Headquarters</p>
-                  <p className="text-foreground/90">Punjab & Delhi NCR, India</p>
+                  <p className="text-foreground/90">Jammu, J&K, India</p>
                 </div>
               </div>
             </div>

@@ -89,7 +89,7 @@ export default function ServicesPage() {
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-60" />
                   <div className="absolute bottom-4 left-4 font-mono text-[11px] text-white/90 bg-black/60 px-3 py-1 rounded-md border border-white/10 backdrop-blur-md">
-                    23DC STUDIO DISCIPLINE REF: {item.id}
+                    STUDIO PARADOX DISCIPLINE REF: {item.id}
                   </div>
                 </div>
               </div>

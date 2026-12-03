@@ -2,7 +2,7 @@ export const faqs = [
   {
     id: '01',
     question: 'What services do you offer, and what does your scope of work include?',
-    answer: '23DC Architects provides end-to-end comprehensive architectural and interior design services. Our scope covers conceptual design, master planning, 3D and VR simulations, structural consultancy coordination, detailed construction drawings (GFC), material curation, bespoke furniture design, and rigorous on-site supervision until final handover.'
+    answer: 'Studio Paradox provides end-to-end comprehensive architectural, structural, and interior design services. Our scope covers conceptual design, master planning, 3D and VR simulations, structural consultancy, detailed construction drawings (GFC), material curation, bespoke furniture design, and rigorous on-site supervision until final handover.'
   },
   {
     id: '02',
@@ -12,7 +12,7 @@ export const faqs = [
   {
     id: '03',
     question: 'Do you undertake projects outside your city or internationally?',
-    answer: 'Yes. While our primary design studio is based in Jalandhar, Punjab, our portfolio spans Delhi NCR, Haryana, Rajasthan, Gujarat, Mumbai, and international locations including Sydney, Australia. We utilize remote digital coordination, VR reviews, and scheduled physical site visits to maintain strict quality standards regardless of location.'
+    answer: 'Yes. While our primary design studio is based in Jammu, Jammu & Kashmir, our portfolio spans North India, Delhi NCR, Haryana, Rajasthan, Gujarat, and international commissions. We utilize remote digital coordination, VR reviews, and scheduled physical site visits to maintain strict quality standards regardless of location.'
   },
   {
     id: '04',

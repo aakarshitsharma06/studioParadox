@@ -101,10 +101,19 @@ export default function Footer() {
               <span className="font-display text-xs text-white uppercase tracking-wider">Studio Paradox</span>
             </div>
             <p className="text-foreground/70 leading-relaxed">
-              31.3°N · 75.6°E<br />
-              Punjab, India<br />
+              32.7°N · 74.8°E<br />
+              Jammu, India<br />
               Mon — Sat 09:30 to 18:30 IST
             </p>
+            <a
+              href="https://www.instagram.com/studio.paradoxx/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 mt-3 text-accent hover:text-white transition-colors uppercase tracking-wider text-[11px]"
+            >
+              <span>Instagram @studio.paradoxx</span>
+              <ArrowUpRight className="w-3 h-3" />
+            </a>
           </div>
         </div>
 

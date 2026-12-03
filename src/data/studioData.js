@@ -2,19 +2,13 @@ export const studioInfo = {
   manifesto: 'We build stories through space, light, material, and detail — modern in approach, rooted in emotion, designed with intent.',
   quote: '“Design should be honest, beautiful, useful and purposeful — architecture that understands how people actually live.”',
   founded: '2009',
-  headquarters: 'Studio Paradox (31.3°N · 75.6°E)',
+  headquarters: 'Studio Paradox · Jammu (32.7°N · 74.8°E)',
   founders: [
     {
-      name: 'Principal Architect & Founder',
-      role: 'Co-Founder & Design Director',
-      image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=1974&auto=format&fit=crop',
-      bio: 'Leads design direction and conceptual master planning at Studio Paradox, bringing relentless clarity and architectural restraint to every site.'
-    },
-    {
-      name: 'Managing Partner & Principal',
-      role: 'Co-Founder & Technical Lead',
-      image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=1974&auto=format&fit=crop',
-      bio: 'Oversees technical detailing, material research, and spatial choreography, ensuring design purity translates flawlessly into built execution.'
+      name: 'Er. Ayush Mahajan',
+      role: 'Founder & Principal',
+      image: '/media/projects/elevation-home.jpg',
+      bio: 'Leads Studio Paradox from its Jammu headquarters, combining structural engineering precision with contemporary architectural clarity and tactile spatial storytelling.'
     }
   ],
   stats: [
