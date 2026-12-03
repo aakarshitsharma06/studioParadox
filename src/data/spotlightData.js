@@ -52,6 +52,6 @@ export const pressAchievements = [
   { title: 'Featured on NDTV Good Times', publication: 'NDTV', year: '2023' },
   { title: 'Featured in The Times of India', publication: 'The Times of India', year: '2025' },
   { title: 'A+D Top Fifty Studios', publication: 'Architecture + Design', year: '2024' },
-  { title: "Punjab Residence on The Architect's Diary", publication: "The Architect's Diary", year: '2024' },
+  { title: "Jammu Residence on The Architect's Diary", publication: "The Architect's Diary", year: '2024' },
   { title: 'Special Award — Dream Home 2025', publication: 'Design Matrix', year: '2025' }
 ];
