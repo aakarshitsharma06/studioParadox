@@ -188,6 +188,21 @@ export default function ProjectDetailPage() {
               </span>
             </div>
 
+            {project.video && (
+              <div className="aspect-[16/9] rounded-xl overflow-hidden border border-white/10 bg-black">
+                <video
+                  src={project.video}
+                  poster={project.heroImage}
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
+                  controls
+                  className="w-full h-full object-cover"
+                />
+              </div>
+            )}
+
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {project.gallery.map((img, i) => (
                 <div key={i} className="aspect-[4/3] rounded-xl overflow-hidden border border-white/10 group">

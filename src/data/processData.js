@@ -9,7 +9,7 @@ export const processSteps = [
       'Owner lifestyle interviews & functional programming',
       'Massing options and architectural concept sketches'
     ],
-    image: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=1931&auto=format&fit=crop'
+    image: '/media/projects/elevation-home.jpg'
   },
   {
     id: '02',
@@ -21,7 +21,8 @@ export const processSteps = [
       'Hyper-realistic 3D rendering and daylight simulation',
       'VR headset immersive walkthrough in the studio'
     ],
-    image: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?q=80&w=2070&auto=format&fit=crop'
+    image: '/media/projects/esha-residence.jpg',
+    video: '/media/projects/hero-walkthrough.mp4'
   },
   {
     id: '03',
@@ -33,7 +34,7 @@ export const processSteps = [
       'Window joinery and custom louver specifications',
       'Material sample tactile approval sessions'
     ],
-    image: 'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?q=80&w=2070&auto=format&fit=crop'
+    image: '/media/projects/purkhoo-front.jpg'
   },
   {
     id: '04',
@@ -45,6 +46,6 @@ export const processSteps = [
       'Regular on-site quality benchmarks and mockups',
       'Coordination between structural, MEP, and interior artisans'
     ],
-    image: 'https://images.unsplash.com/photo-1541888946425-d0fbb186f5f7?q=80&w=2070&auto=format&fit=crop'
+    image: '/media/projects/villa-7.jpg'
   }
 ];

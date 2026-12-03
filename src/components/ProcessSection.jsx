@@ -7,32 +7,29 @@ const processSteps = [
     title: 'Concept',
     description:
       'This is where ideas take shape. We study the site, understand lifestyle needs, and define the core vision of the project before any form is fixed.',
-    image:
-      'https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=1931&auto=format&fit=crop',
+    image: '/media/projects/elevation-home.jpg',
   },
   {
     number: '02',
     title: 'Walkthrough & Plan',
     description:
       'The design is translated into clear plans and walkthroughs, allowing clients to experience spaces, proportions, and flow before moving forward.',
-    image:
-      'https://images.unsplash.com/photo-1541888946425-d0fbb186f5f7?q=80&w=2070&auto=format&fit=crop',
+    image: '/media/projects/esha-residence.jpg',
+    video: '/media/projects/hero-walkthrough.mp4',
   },
   {
     number: '03',
     title: 'Elevations',
     description:
       'Facades are carefully composed by balancing materials, proportions, and light, giving the project its identity and character.',
-    image:
-      'https://images.unsplash.com/photo-1600585154526-990dced4db0d?q=80&w=2070&auto=format&fit=crop',
+    image: '/media/projects/purkhoo-front.jpg',
   },
   {
     number: '04',
     title: 'Site Work',
     description:
       'Design meets execution on site, where drawings are translated into reality through close coordination, detailing, and supervision.',
-    image:
-      'https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=2069&auto=format&fit=crop',
+    image: '/media/projects/villa-7.jpg',
   },
 ];
 
@@ -101,13 +98,28 @@ function ProcessStepItem({ step, index, scrollYProgress }) {
             transformStyle: 'preserve-3d',
           }}
         >
-          <motion.img
-            src={step.image}
-            alt={step.title}
-            className="absolute inset-0 w-full h-full object-cover will-change-transform"
-            style={{ y: yParallax, scale: scaleParallax }}
-            loading="lazy"
-          />
+          {step.video ? (
+            <motion.video
+              src={step.video}
+              poster={step.image}
+              autoPlay
+              loop
+              muted
+              playsInline
+              preload="metadata"
+              aria-label={step.title}
+              className="absolute inset-0 w-full h-full object-cover will-change-transform"
+              style={{ y: yParallax, scale: scaleParallax }}
+            />
+          ) : (
+            <motion.img
+              src={step.image}
+              alt={step.title}
+              className="absolute inset-0 w-full h-full object-cover will-change-transform"
+              style={{ y: yParallax, scale: scaleParallax }}
+              loading="lazy"
+            />
+          )}
           <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent pointer-events-none" />
 
           {/* Bottom Step Meta */}

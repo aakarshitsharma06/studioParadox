@@ -28,42 +28,42 @@ export const studioInfo = {
       title: 'A facade that reflects the studio.',
       name: 'THE FACADE',
       description: 'Clean geometry, honest concrete texture, and dark powder-coated louvers establish a calm presence on the street.',
-      image: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=2069&auto=format&fit=crop'
+      image: '/media/projects/elevation-home.jpg'
     },
     {
       id: '02',
       title: 'The beginning of a calm and thoughtful experience.',
       name: 'THE RECEPTION',
       description: 'An uncluttered arrival framed by warm travertine and soft acoustic lighting.',
-      image: 'https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=2069&auto=format&fit=crop'
+      image: '/media/projects/suite-r1.jpg'
     },
     {
       id: '03',
       title: 'Where every material tells part of the story.',
       name: 'MATERIAL ARCHIVE',
       description: 'Over 800 curated stone slabs, timber veneers, architectural hardware, and metal finishes for tactile client workshops.',
-      image: 'https://images.unsplash.com/photo-1581092335397-9583fe92d232?q=80&w=2070&auto=format&fit=crop'
+      image: '/media/projects/suite-r3.jpg'
     },
     {
       id: '04',
       title: 'Where creativity moves together in real time.',
       name: 'DESIGN WORKSTATIONS',
       description: 'Open-concept studio desks equipped with real-time BIM, VR visualization headsets, and parametric 3D tooling.',
-      image: 'https://images.unsplash.com/photo-1497215728101-856f4ea42174?q=80&w=2070&auto=format&fit=crop'
+      image: '/media/projects/purkhoo-facade.jpg'
     },
     {
       id: '05',
       title: 'Where conversations turn into meaningful direction.',
       name: 'CONFERENCE FORUM',
       description: 'An acoustic presentation room centered around a monolithic walnut board table and 4K projection display.',
-      image: 'https://images.unsplash.com/photo-1497366811353-6870744d04b2?q=80&w=2069&auto=format&fit=crop'
+      image: '/media/projects/suite-r2.jpg'
     },
     {
       id: '06',
       title: 'Where the pace softens and people reconnect.',
       name: 'STUDIO TERRACE',
       description: 'A lush rooftop garden planted with indigenous grasses, offering an open sky for casual team lunches and evening catch-ups.',
-      image: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=2070&auto=format&fit=crop'
+      image: '/media/projects/ritu-mixed-use.jpg'
     }
   ],
   team: [

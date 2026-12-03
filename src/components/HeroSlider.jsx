@@ -184,9 +184,15 @@ export default function HeroSlider() {
                   }}
                 >
                   {/* Hero Media Background */}
-                  <img
-                    src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=2070&auto=format&fit=crop"
-                    alt="Studio Paradox Hero Reel"
+                  <video
+                    src="/media/projects/hero-walkthrough.mp4"
+                    poster="/media/projects/esha-residence.jpg"
+                    autoPlay
+                    loop
+                    muted
+                    playsInline
+                    preload="auto"
+                    aria-label="Studio Paradox Hero Reel"
                     className="absolute inset-0 w-full h-full transition-transform duration-1000 ease-out group-hover:scale-[1.03] object-cover"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-black/60 pointer-events-none" />

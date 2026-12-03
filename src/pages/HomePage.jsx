@@ -94,8 +94,8 @@ export default function HomePage() {
               {/* Studio Image */}
               <div className="relative aspect-[16/9] rounded-2xl overflow-hidden border border-white/10 group">
                 <img
-                  src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=2070&auto=format&fit=crop"
-                  alt="Studio Paradox Principal Architects"
+                  src="/media/projects/ram-residence.jpg"
+                  alt="Studio Paradox Architectural Showcase"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent" />

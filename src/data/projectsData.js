@@ -8,19 +8,20 @@ export const signatureProjects = [
     location: 'Amritsar, Punjab, India',
     year: '2024',
     area: '14,500 sq.ft',
-    heroImage: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=2070&auto=format&fit=crop',
-    secondaryImage: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=2075&auto=format&fit=crop',
+    heroImage: '/media/projects/esha-residence.jpg',
+    secondaryImage: '/media/projects/parabolic-s4.jpg',
+    video: '/media/projects/hero-walkthrough.mp4',
     tagline: 'A sanctuary formed by water, raw stone, and expansive courtyards.',
     description: 'Ananda is an architectural retreat in Punjab that redefines residential serenity. Built as an inward-facing sanctuary, the home navigates intense regional heat through expansive water courtyards, deep verandas, and porous concrete screens.',
     drawings: [
-      'https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=1931&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1541888946425-d0fbb186f5f7?q=80&w=2070&auto=format&fit=crop'
+      '/media/projects/elevation-home.jpg',
+      '/media/projects/purkhoo-facade.jpg'
     ],
     gallery: [
-      'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=2070&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=2053&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?q=80&w=2070&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=1974&auto=format&fit=crop'
+      '/media/projects/esha-residence.jpg',
+      '/media/projects/parabolic-s4.jpg',
+      '/media/projects/suite-r1.jpg',
+      '/media/projects/suite-r2.jpg'
     ],
     chapters: [
       {
@@ -55,17 +56,18 @@ export const signatureProjects = [
     location: 'Amritsar, Punjab',
     year: '2023',
     area: '18,200 sq.ft',
-    heroImage: 'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?q=80&w=2070&auto=format&fit=crop',
-    secondaryImage: 'https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?q=80&w=2070&auto=format&fit=crop',
+    heroImage: '/media/projects/ram-residence.jpg',
+    secondaryImage: '/media/projects/purkhoo-front.jpg',
     tagline: 'A calm, context-responsive home sculpted around light and cantilevered planes.',
     description: 'Residence Ondra is composed around monumental cantilevered eaves and a central double-height crystal volume that binds the social suites with private familial quarters.',
     drawings: [
-      'https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=1931&auto=format&fit=crop'
+      '/media/projects/elevation-home.jpg'
     ],
     gallery: [
-      'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?q=80&w=2070&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1600585154526-990dced4db0d?q=80&w=2070&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=2000&auto=format&fit=crop'
+      '/media/projects/ram-residence.jpg',
+      '/media/projects/purkhoo-front.jpg',
+      '/media/projects/purkhoo-columns.jpg',
+      '/media/projects/purkhoo-stilt.jpg'
     ],
     chapters: [
       {
@@ -95,17 +97,17 @@ export const signatureProjects = [
     location: 'Jalandhar, Punjab',
     year: '2024',
     area: '22,000 sq.ft',
-    heroImage: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=2075&auto=format&fit=crop',
-    secondaryImage: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=2070&auto=format&fit=crop',
+    heroImage: '/media/projects/sanjeev-pavilion.jpg',
+    secondaryImage: '/media/projects/cll-villa.jpg',
     tagline: 'Timeless classical geometry meets sculptural contemporary proportion.',
     description: 'An architectural statement in white sandstone and pristine alabaster stone. The Grand Alabaster merges classical colonnade rhythms with ultra-contemporary open plan living.',
     drawings: [
-      'https://images.unsplash.com/photo-1541888946425-d0fbb186f5f7?q=80&w=2070&auto=format&fit=crop'
+      '/media/projects/villa-7.jpg'
     ],
     gallery: [
-      'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=2075&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1600607687644-c7171b42498f?q=80&w=2070&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?q=80&w=2070&auto=format&fit=crop'
+      '/media/projects/sanjeev-pavilion.jpg',
+      '/media/projects/cll-villa.jpg',
+      '/media/projects/villa-7.jpg'
     ],
     chapters: [
       {
@@ -135,17 +137,17 @@ export const signatureProjects = [
     location: 'Chandigarh Capital Region, India',
     year: '2023',
     area: '16,000 sq.ft',
-    heroImage: 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=1974&auto=format&fit=crop',
-    secondaryImage: 'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?q=80&w=2070&auto=format&fit=crop',
+    heroImage: '/media/projects/suite-r3.jpg',
+    secondaryImage: '/media/projects/suite-r2.jpg',
     tagline: 'Warm minimalism elevated through bespoke craftsmanship and tailored textures.',
     description: 'The Ivory Royale explores warm neutral palettes, brushed brass accents, and monolithic stone fireplaces to craft an atmosphere of relaxed, unpretentious grandeur.',
     drawings: [
-      'https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=1931&auto=format&fit=crop'
+      '/media/projects/suite-r1.jpg'
     ],
     gallery: [
-      'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=1974&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=2000&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=2070&auto=format&fit=crop'
+      '/media/projects/suite-r3.jpg',
+      '/media/projects/suite-r2.jpg',
+      '/media/projects/suite-r1.jpg'
     ],
     chapters: [
       {
@@ -170,16 +172,17 @@ export const signatureProjects = [
     location: 'Rajasthan, India',
     year: '2024',
     area: '35,000 sq.ft',
-    heroImage: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=2070&auto=format&fit=crop',
-    secondaryImage: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=2075&auto=format&fit=crop',
+    heroImage: '/media/projects/ritu-mixed-use.jpg',
+    secondaryImage: '/media/projects/villa-7.jpg',
     tagline: 'A modern tribute to historic royal pavilions, courtyards, and stepwells.',
     description: 'Amerbagh bridges centuries of Indian architectural wisdom with modern structural lightness. Terraced gardens cascade into private sunken stone pools.',
     drawings: [
-      'https://images.unsplash.com/photo-1541888946425-d0fbb186f5f7?q=80&w=2070&auto=format&fit=crop'
+      '/media/projects/purkhoo-facade.jpg'
     ],
     gallery: [
-      'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=2070&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=2070&auto=format&fit=crop'
+      '/media/projects/ritu-mixed-use.jpg',
+      '/media/projects/villa-7.jpg',
+      '/media/projects/purkhoo-facade.jpg'
     ],
     chapters: [
       {
@@ -208,7 +211,7 @@ export const allProjects = [
     location: 'Punjab, IN',
     year: '2023',
     area: '12,000 sq.ft',
-    heroImage: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?q=80&w=2070&auto=format&fit=crop',
+    heroImage: '/media/projects/parabolic-s4.jpg',
     style: 'Modern',
     description: 'A sharp, cubist private bungalow exploring floating geometric volumes.'
   },
@@ -221,7 +224,7 @@ export const allProjects = [
     location: 'Panchkula, Haryana',
     year: '2024',
     area: '15,000 sq.ft',
-    heroImage: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=2053&auto=format&fit=crop',
+    heroImage: '/media/projects/purkhoo-front.jpg',
     style: 'Modern',
     description: 'Deep terracotta louvers filter solar radiation across dynamic cantilevered balconies.'
   },
@@ -234,7 +237,7 @@ export const allProjects = [
     location: 'New Delhi, IN',
     year: '2023',
     area: '48,000 sq.ft',
-    heroImage: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2070&auto=format&fit=crop',
+    heroImage: '/media/projects/ritu-mixed-use.jpg',
     style: 'Commercial',
     description: 'An iconic, biophilic corporate headquarters marrying nature, light, and modern workspaces.'
   },
@@ -247,7 +250,7 @@ export const allProjects = [
     location: 'Punjab, IN',
     year: '2024',
     area: '25,000 sq.ft',
-    heroImage: 'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?q=80&w=2070&auto=format&fit=crop',
+    heroImage: '/media/projects/cll-villa.jpg',
     style: 'Tropical',
     description: 'An organic agricultural retreat nested seamlessly within native Punjab forest canopies.'
   },
@@ -260,7 +263,7 @@ export const allProjects = [
     location: 'Punjab, IN',
     year: '2023',
     area: '19,000 sq.ft',
-    heroImage: 'https://images.unsplash.com/photo-1580587771525-78b9dba3b914?q=80&w=1974&auto=format&fit=crop',
+    heroImage: '/media/projects/purkhoo-columns.jpg',
     style: 'Tropical',
     description: 'A botanical estate where indoor pavilions and lush water gardens bleed seamlessly together.'
   },
@@ -273,7 +276,7 @@ export const allProjects = [
     location: 'Gujarat, IN',
     year: '2024',
     area: '11,500 sq.ft',
-    heroImage: 'https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?q=80&w=2070&auto=format&fit=crop',
+    heroImage: '/media/projects/elevation-home.jpg',
     style: 'Modern',
     description: 'A sculptural composition of board-formed concrete and corten steel.'
   },
@@ -286,7 +289,7 @@ export const allProjects = [
     location: 'Ludhiana, Punjab',
     year: '2023',
     area: '20,000 sq.ft',
-    heroImage: 'https://images.unsplash.com/photo-1600573472550-8090b5e0745e?q=80&w=2070&auto=format&fit=crop',
+    heroImage: '/media/projects/purkhoo-facade.jpg',
     style: 'Modern',
     description: 'Two mirroring volumes connected by an elevated glass bridge and tranquil shared pond.'
   },
@@ -299,7 +302,7 @@ export const allProjects = [
     location: 'Punjab, IN',
     year: '2024',
     area: '16,500 sq.ft',
-    heroImage: 'https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?q=80&w=2084&auto=format&fit=crop',
+    heroImage: '/media/projects/villa-7.jpg',
     style: 'Modern',
     description: 'Honest textured concrete monoliths accented with dark anodized aluminum joinery.'
   },
@@ -312,7 +315,7 @@ export const allProjects = [
     location: 'Vasant Vihar, New Delhi, IN',
     year: '2024',
     area: '9,800 sq.ft',
-    heroImage: 'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?q=80&w=2070&auto=format&fit=crop',
+    heroImage: '/media/projects/suite-r1.jpg',
     style: 'Classical',
     description: 'A whisper-quiet luxury apartment embracing bespoke fluted millwork and silk wall coverings.'
   },
@@ -325,7 +328,7 @@ export const allProjects = [
     location: 'Sydney, Australia',
     year: '2024',
     area: '13,200 sq.ft',
-    heroImage: 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?q=80&w=2071&auto=format&fit=crop',
+    heroImage: '/media/projects/purkhoo-stilt.jpg',
     style: 'Modern',
     description: 'Cantilevered basalt stone terraces overlooking coastal cliffs and the Pacific horizon.'
   },
@@ -338,7 +341,7 @@ export const allProjects = [
     location: 'Punjab, IN',
     year: '2023',
     area: '28,000 sq.ft',
-    heroImage: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=2070&auto=format&fit=crop',
+    heroImage: '/media/projects/cll-villa.jpg',
     style: 'Classical',
     description: 'Classical symmetry reimagined with sleek, razor-thin lines and expansive glazing.'
   }

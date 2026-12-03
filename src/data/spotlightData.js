@@ -5,7 +5,7 @@ export const spotlightCollaborations = [
     title: 'Studio Paradox x Dhurandhar: The Revenge',
     description: 'Studio Paradox joins Dhurandhar: The Revenge, with a studio-designed residence featured on screen as an architectural character in modern cinema.',
     tag: 'CINEMA COLLABORATION',
-    image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=2070&auto=format&fit=crop',
+    image: '/media/projects/esha-residence.jpg',
     stat: 'National Release'
   },
   {
@@ -14,7 +14,7 @@ export const spotlightCollaborations = [
     title: 'Studio Paradox x National Broadcast Anchor',
     description: 'Designing a bespoke private retreat for one of India’s foremost news anchors — focused on quiet, uncluttered elegance and acoustic sanctuary.',
     tag: 'PRIVATE COMMISSION',
-    image: 'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?q=80&w=2070&auto=format&fit=crop',
+    image: '/media/projects/ram-residence.jpg',
     stat: 'Featured on NDTV'
   },
   {
@@ -23,7 +23,7 @@ export const spotlightCollaborations = [
     title: 'Studio Paradox x Cinema Director Retreat',
     description: 'An intimate, earthy Himalayan retreat crafted with local timber and stone, capturing the spiritual tranquility of Himachal Pradesh.',
     tag: 'CELEBRITY HOME',
-    image: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=2075&auto=format&fit=crop',
+    image: '/media/projects/sanjeev-pavilion.jpg',
     stat: 'Architectural Digest'
   },
   {
@@ -32,7 +32,7 @@ export const spotlightCollaborations = [
     title: 'Studio Paradox x Administrative HQ',
     description: 'A state-of-the-art administrative headquarters in New Delhi reflecting Indian heritage through contemporary sustainable architecture.',
     tag: 'CORPORATE HEADQUARTERS',
-    image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2070&auto=format&fit=crop',
+    image: '/media/projects/ritu-mixed-use.jpg',
     stat: '48,000 sq.ft'
   }
 ];

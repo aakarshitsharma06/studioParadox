@@ -11,7 +11,7 @@ export const services = [
       'Cultural Institutions & Public Pavilions',
       'Structural Feasibility & Master Planning'
     ],
-    image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=2070&auto=format&fit=crop'
+    image: '/media/projects/parabolic-s4.jpg'
   },
   {
     id: '02',
@@ -25,7 +25,7 @@ export const services = [
       'Custom Furniture & Object Prototyping',
       'Art Curation & Spatial Styling'
     ],
-    image: 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=1974&auto=format&fit=crop'
+    image: '/media/projects/suite-r2.jpg'
   },
   {
     id: '03',
@@ -38,7 +38,7 @@ export const services = [
       'Environmental Impact & Sun-Wind Studies',
       'Zoning & Regulatory Consultancy'
     ],
-    image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2070&auto=format&fit=crop'
+    image: '/media/projects/ritu-mixed-use.jpg'
   },
   {
     id: '04',
@@ -51,7 +51,7 @@ export const services = [
       'Topographical Earth Sculpting',
       'Outdoor Pavilion & Veranda Lounges'
     ],
-    image: 'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=2070&auto=format&fit=crop'
+    image: '/media/projects/cll-villa.jpg'
   },
   {
     id: '05',
@@ -64,7 +64,7 @@ export const services = [
       'Seismic Resistance Engineering',
       'Advanced Steel & Timber Hybrid Frames'
     ],
-    image: 'https://images.unsplash.com/photo-1541888946425-d0fbb186f5f7?q=80&w=2070&auto=format&fit=crop'
+    image: '/media/projects/purkhoo-columns.jpg'
   },
   {
     id: '06',
@@ -77,6 +77,6 @@ export const services = [
       'Architectural Downlights & Chandeliers',
       'Limited-Edition Studio Objects'
     ],
-    image: 'https://images.unsplash.com/photo-1581092335397-9583fe92d232?q=80&w=2070&auto=format&fit=crop'
+    image: '/media/projects/suite-r1.jpg'
   }
 ];
